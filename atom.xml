@@ -10,7 +10,30 @@
   <rights>All rights reserved 2026, 阿寻</rights>
   <subtitle>我是阿寻。一个田野调查者。一半在街头收集人间，一半在云端放牧想象。这里是我的赤脚漫游指南。</subtitle>
   <title>一半在街头，一半在云端</title>
-  <updated>2026-06-11T12:44:08.198Z</updated>
+  <updated>2026-12-02T17:06:48.437Z</updated>
+  <entry>
+    <author>
+      <name>阿寻</name>
+    </author>
+    <category term="学习笔记" scheme="https://snjylin.github.io/blog/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
+    <category term="技术" scheme="https://snjylin.github.io/blog/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/%E6%8A%80%E6%9C%AF/"/>
+    <category term="前端" scheme="https://snjylin.github.io/blog/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/%E6%8A%80%E6%9C%AF/%E5%89%8D%E7%AB%AF/"/>
+    <category term="技术" scheme="https://snjylin.github.io/blog/tags/%E6%8A%80%E6%9C%AF/"/>
+    <category term="前端" scheme="https://snjylin.github.io/blog/tags/%E5%89%8D%E7%AB%AF/"/>
+    <category term="git" scheme="https://snjylin.github.io/blog/tags/git/"/>
+    <content>
+      <![CDATA[<h2 id="问题背景"><a href="#问题背景" class="headerlink" title="问题背景"></a>问题背景</h2><p>今天git push提交代码时被拒绝<br>提示 </p><p>Username for ‘<a href="https://github.com/">https://github.com</a>‘:<br>Password for ‘https:&#x2F;&#x2F;你注册GitHub的邮箱@github.com’:</p><p>按照界面的提示内容直接输入github的用户名称和登录密码是一直报错失败</p><h2 id="问题排查"><a href="#问题排查" class="headerlink" title="问题排查"></a>问题排查</h2><p>搜索方案，GitHub因为安全问题修改了设置</p><h2 id="解决方案"><a href="#解决方案" class="headerlink" title="解决方案"></a>解决方案</h2><p>1、关于弹窗“username for’<a href="https://github.com"输入内容是必须是自己注册github的邮箱;而不是自己的github用户名称./">https://github.com&quot;输入内容是必须是自己注册github的邮箱；而不是自己的github用户名称。</a><br>2、关于”password for http:&#x2F;&#x2F;你注册github的邮箱@github.com”弹窗输入的内容是自己在github上设置的授权token令牌内容，而不是自己的github登录密码。</p><p>在github上设置的授权token令牌步骤如下：<br>1、登录GitHub<br>2、选择右上角的图标-&gt;Settings-&gt;Developer settings-&gt;选择【Personal access tokens】下的，我这边是勾选了repo的全部内容，其他的权限根据自己的需要勾选，拉到最下面点击【Generate token】即可生成令牌<br>3、将生成的令牌内容复制到“password for http:&#x2F;&#x2F;你注册github的邮箱@github.com”弹窗内容里面即可。<br>注意：生成的这个令牌只会显示一次，若还需要则需要点击在重新生成一次后再输入即可。</p><p>问题解决参考：<br>1.<a href="https://blog.csdn.net/xiaochenXIHUA/article/details/143420510">将本地代码推送github仓库时弹窗username for ‘https://github.com‘处理方法</a></p>]]>
+    </content>
+    <id>https://snjylin.github.io/blog/2026/12/03/git-%E6%8E%A8%E9%80%81%E6%8F%90%E7%A4%BAUsername-for-https-github-com/</id>
+    <link href="https://snjylin.github.io/blog/2026/12/03/git-%E6%8E%A8%E9%80%81%E6%8F%90%E7%A4%BAUsername-for-https-github-com/"/>
+    <published>2026-12-02T16:58:24.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="问题背景"><a href="#问题背景" class="headerlink" title="问题背景"></a>问题背景</h2><p>今天git push提交代码时被拒绝<br>提示 </p>
+<p>Username for ‘<a href="https:]]>
+    </summary>
+    <title>git 推送提示Username for https://github.com:</title>
+    <updated>2026-12-02T17:06:48.437Z</updated>
+  </entry>
   <entry>
     <author>
       <name>阿寻</name>
@@ -403,27 +426,6 @@
 <li><input checked="" disabled=]]>
     </summary>
     <title>影单</title>
-    <updated>2023-05-31T11:54:22.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>阿寻</name>
-    </author>
-    <category term="清单" scheme="https://snjylin.github.io/blog/categories/%E6%B8%85%E5%8D%95/"/>
-    <category term="todolist" scheme="https://snjylin.github.io/blog/tags/todolist/"/>
-    <content>
-      <![CDATA[<ul><li><input disabled="" type="checkbox"> 《平凡的世界》 作者: 路遥</li><li><input disabled="" type="checkbox"> 《活着》 作者: 余华</li><li><input disabled="" type="checkbox"> 《百年孤独》 作者 : [哥伦比亚] 加西亚•马尔克斯</li><li><input disabled="" type="checkbox"> 《1984》 作者 : [英] 乔治•奥威尔</li><li><input disabled="" type="checkbox"> 《瓦尔登湖》 作者: (美)亨利戴维梭罗</li><li><input disabled="" type="checkbox"> 《三体》 作者: 刘慈欣</li><li><input checked="" disabled="" type="checkbox"> 《三重门》 作者: 韩寒</li><li><input disabled="" type="checkbox"> 《万历十五年》 作者: 黄仁宇</li><li><input checked="" disabled="" type="checkbox"> 《围城》 作者: 钱钟书</li><li><input disabled="" type="checkbox"> 《悲惨世界》 作者: 雨果</li><li><input checked="" disabled="" type="checkbox"> 《月亮和六便士》 作者 : [英] 威廉•萨默塞特•毛姆</li><li><input checked="" disabled="" type="checkbox"> 《解忧杂货店》 作者 : [日] 东野圭吾</li><li><input checked="" disabled="" type="checkbox"> 《霍乱时期的爱情》 作者 : [哥伦比亚] 加西亚•马尔克斯</li><li><input disabled="" type="checkbox"> 《杀死一只知更鸟》 作者 : [美] 哈珀•李</li><li><input disabled="" type="checkbox"> 《不能承受的生命之轻》 作者: [捷克] 米兰•昆德拉</li><li><input disabled="" type="checkbox"> 《白鹿原》 作者: 陈忠实</li><li><input disabled="" type="checkbox"> 《挪威的森林》 作者 : [日] 村上春树</li><li><input checked="" disabled="" type="checkbox"> 《穆斯林的葬礼》 作者: 霍达</li><li><input checked="" disabled="" type="checkbox"> 《局外人》 作者: 阿尔贝·加缪</li><li><input disabled="" type="checkbox"> 《麦田里的守望者》</li><li><input disabled="" type="checkbox"> 《了不起的盖茨比》</li><li><input disabled="" type="checkbox"> 《基督山伯爵》</li><li><input disabled="" type="checkbox"> 《苏菲的世界》</li><li><input disabled="" type="checkbox"> 《没有人给他写信的上校》 作者 : [哥伦比亚] 加西亚•马尔克斯</li><li><input disabled="" type="checkbox"> 《枪炮、病菌与钢铁》</li><li><input disabled="" type="checkbox"> 《渴望生活·梵高传》</li><li><input checked="" disabled="" type="checkbox"> 《小王子》</li><li><input checked="" disabled="" type="checkbox"> 《追风筝的人》</li><li><input disabled="" type="checkbox"> 《人类简史》</li><li><input disabled="" type="checkbox"> 《漫长的告别》</li><li><input disabled="" type="checkbox"> 《暗算》</li><li><input disabled="" type="checkbox"> 《额尔古纳河右岸》</li><li><input disabled="" type="checkbox"> 《乡关何处》</li><li><input disabled="" type="checkbox"> 《酒吧长谈》</li><li><input disabled="" type="checkbox"> 《给青年小说家的信》</li><li><input disabled="" type="checkbox"> 《看不见的大猩猩》</li><li><input disabled="" type="checkbox"> 《动物精神》</li><li><input disabled="" type="checkbox"> 《万寿寺》</li><li><input checked="" disabled="" type="checkbox"> 《飘》</li><li><input disabled="" type="checkbox"> 《房思琪的初恋乐园》</li><li><input disabled="" type="checkbox"> 《未来简史》</li><li><input disabled="" type="checkbox"> 《树上的男爵》 作者 : [意] 伊塔洛·卡尔维诺</li><li><input disabled="" type="checkbox"> 《生存与命运》 作者 : [苏] 瓦·格罗斯曼</li><li><input disabled="" type="checkbox"> 《巨人的陨落》 作者 : [英] 肯·福莱特</li><li><input disabled="" type="checkbox"> 《查令十字街84号》</li><li><input disabled="" type="checkbox"> 《无人生还》</li><li><input disabled="" type="checkbox"> 《尘埃落定》</li><li><input disabled="" type="checkbox"> 《人类群星闪耀时》</li><li><input disabled="" type="checkbox"> 《贝多芬传》 罗曼-罗兰</li><li><input disabled="" type="checkbox"> 《米开朗琪罗传》 罗曼-罗兰</li><li><input disabled="" type="checkbox"> 《托尔斯泰传》 罗曼-罗兰</li><li><input disabled="" type="checkbox"> 《詹姆斯-乔伊斯传》 理查德-艾尔曼</li><li><input disabled="" type="checkbox"> 《天才之为责任——维特根斯坦》</li><li><input disabled="" type="checkbox"> 《知无涯者——拉马努金》</li><li><input disabled="" type="checkbox"> 《孤独的猎手：卡森·麦卡勒斯传》</li><li><input disabled="" type="checkbox"> 《忏悔录》</li><li><input checked="" disabled="" type="checkbox"> 《钢铁是怎样炼成的》</li><li><input disabled="" type="checkbox"> 《日瓦戈医生》</li><li><input disabled="" type="checkbox"> 《滚雪球-沃伦巴菲特传》</li><li><input disabled="" type="checkbox"> 《回忆录》格雷厄姆</li><li><input disabled="" type="checkbox"> 《萨姆沃尔顿传》</li><li><input checked="" disabled="" type="checkbox"> 《乔布斯传》</li><li><input disabled="" type="checkbox"> 《牛顿传》</li><li><input disabled="" type="checkbox"> 《希特勒传》</li><li><input disabled="" type="checkbox"> 《本·拉登传：一个恐怖大亨的隐秘人生》</li><li><input disabled="" type="checkbox"> 《毛泽东传》 特里尔</li><li><input disabled="" type="checkbox"> 《红太阳是怎样升起的》 高华</li><li><input disabled="" type="checkbox"> 《邓小平时代》 傅高义著</li><li><input disabled="" type="checkbox"> 《五柳先生传》</li><li><input disabled="" type="checkbox"> 《史记》</li><li><input disabled="" type="checkbox"> 《洛克菲勒自传》</li><li><input disabled="" type="checkbox"> 《人性的光辉-林肯传》（戴尔.卡耐基著）</li><li><input disabled="" type="checkbox"> 《富兰克林自传》</li><li><input disabled="" type="checkbox"> 《但丁传》薄伽丘</li><li><input disabled="" type="checkbox"> 《我的奋斗》</li><li><input disabled="" type="checkbox"> 《爱因斯坦传》</li><li><input disabled="" type="checkbox"> 《世界因你而不同》</li><li><input disabled="" type="checkbox"> 《激荡三十年》</li><li><input disabled="" type="checkbox"> 《我的一个世纪》董竹君</li><li><input disabled="" type="checkbox"> 《明朝那些事儿》</li><li><input disabled="" type="checkbox"> 《我不要你死于一事无成》 法齐娅·库菲</li></ul>]]>
-    </content>
-    <id>https://snjylin.github.io/blog/2019/08/08/%E4%B9%A6%E5%8D%95/</id>
-    <link href="https://snjylin.github.io/blog/2019/08/08/%E4%B9%A6%E5%8D%95/"/>
-    <published>2019-08-08T02:48:30.000Z</published>
-    <summary>
-      <![CDATA[<ul>
-<li><input disabled="" type="checkbox"> 《平凡的世界》 作者: 路遥</li>
-<li><input disabled="" type="checkbox"> 《活着》 作者: 余华</li>
-<li><input disable]]>
-    </summary>
-    <title>书单</title>
     <updated>2023-05-31T11:54:22.000Z</updated>
   </entry>
 </feed>
